@@ -1,0 +1,8 @@
+{
+  "name": "eis-obsidian-ai-companion",
+  "version": "1.0.0",
+  "description": "Obsidian vault companion for Claude. Use this plugin to find notes, analyze topics, connect ideas, write in your own voice, and create notes following your vault conventions. Requires Obsidian 1.12+ with CLI enabled. Builds a vault memory index inside claude-companion/ for token-efficient, vault-aware assistance.",
+  "author": {
+    "name": "Diego Eis"
+  }
+}
